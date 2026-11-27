@@ -1,5 +1,6 @@
+*.psd
+.vscode/
+tools/
 __pycache__/
 *.py[cod]
-*$py.class
 *.log
-.vscode/
